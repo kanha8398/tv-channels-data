@@ -1,13 +1,5 @@
 {
-  "config": {
-    "CORRECT": 1,
-    "INCORRECT": 0.25,
-    "TIME_MINUTES": 10,
-    "TEST_TITLE": "GS",
-    "START_TIME": "2025-12-01T09:00:00",
-    "END_TIME": "2026-12-01T21:05:00"
-  },
-  "questions": [
-     // ... your questions ...
-  ]
+  "TEST_TITLE": "GS",
+  "START_TIME": "2025-12-01T09:00:00",
+  "END_TIME": "2026-12-01T21:05:00"
 }
