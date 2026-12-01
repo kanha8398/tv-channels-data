@@ -2,9 +2,87 @@
   "config": {
     "CORRECT": 1,
     "INCORRECT": 0.25,
-    "TIME_MINUTES": 20
+    "TIME_MINUTES": 25
   },
   "questions": [
+    {
+      "section": "Events and Summit 2026",
+      "text": "The BRICS Summit 2026 will be held at Bharat Mandapam, New Delhi, on which dates?",
+      "passage": "",
+      "options": [
+        "August 29-30, 2026",
+        "September 12-13, 2026",
+        "July 14-17, 2026",
+        "January 24-25, 2026"
+      ],
+      "correctAnswerIndex": 1,
+      "solution": "The **BRICS Summit 2026** is scheduled for **September 12-13, 2026**, at **Bharat Mandapam, New Delhi**."
+    },
+    {
+      "section": "Important Days and Themes 2026",
+      "text": "What is the theme for Statistics Day 2026?",
+      "passage": "",
+      "options": [
+        "Sustainable Development Goals",
+        "Connecting the world with data we can trust",
+        "Better Data, Better Lives",
+        "Unlocking the Potential of Administrative Data"
+      ],
+      "correctAnswerIndex": 3,
+      "solution": "The theme for Statistics Day 2026 is **\"Unlocking the Potential of Administrative Data.\"**"
+    },
+    {
+      "section": "Events and Summit 2026",
+      "text": "The 3rd India – Nordic Summit 2026 was held in which city?",
+      "passage": "",
+      "options": [
+        "Copenhagen, Denmark",
+        "Helsinki, Finland",
+        "Stockholm, Sweden",
+        "Oslo, Norway"
+      ],
+      "correctAnswerIndex": 3,
+      "solution": "The **3rd India – Nordic Summit 2026** was held in **Oslo, the capital of Norway**. It brought together India and the five Nordic countries: **Denmark, Finland, Iceland, Norway, and Sweden**."
+    },
+    {
+      "section": "Military Exercise & Defence in News",
+      "text": "Which country hosted the multinational military exercise **KHAAN QUEST 2026** at the Five Hills Training Area?",
+      "passage": "",
+      "options": [
+        "Kazakhstan",
+        "Uzbekistan",
+        "Mongolia",
+        "Kyrgyzstan"
+      ],
+      "correctAnswerIndex": 2,
+      "solution": "**Mongolia** was the host country for the multinational military exercise **KHAAN QUEST 2026**."
+    },
+    {
+      "section": "Sports and Awards",
+      "text": "Who is the author of the book \"The Second Orbit: Belief of a Man… Dreams of 1.4 Billion Hearts\"?",
+      "passage": "",
+      "options": [
+        "P. T. Usha",
+        "K. Arumugam",
+        "Ram Nath Kovind",
+        "Shubhanshu Shukla"
+      ],
+      "correctAnswerIndex": 3,
+      "solution": "The book **\"The Second Orbit: Belief of a Man… Dreams of 1.4 Billion Hearts\"** is a memoir (autobiography) authored by **Shubhanshu Shukla**."
+    },
+    {
+      "section": "Important Days and Themes",
+      "text": "For which discovery did Sir C.V. Raman win the 1930 Nobel Prize in Physics?",
+      "passage": "",
+      "options": [
+        "Photoelectric Effect",
+        "Theory of Relativity",
+        "The 'Raman Effect'",
+        "Quantum Mechanics"
+      ],
+      "correctAnswerIndex": 2,
+      "solution": "Sir C.V. Raman earned the **1930 Nobel Prize in Physics** for his discovery of the '**Raman Effect**'."
+    },
     {
       "section": "National Appointments",
       "text": "Who was appointed as the next Chief of the Army Staff?",
@@ -19,121 +97,563 @@
       "solution": "**Lieutenant General Dhiraj Seth** was appointed as the next **Chief of the Army Staff**."
     },
     {
-      "section": "National Appointments",
-      "text": "Who took charge as Education Minister after Dharmendra Pradhan's resignation?",
+      "section": "Important Days and Themes",
+      "text": "What is the theme for World Wildlife Day 2026?",
       "passage": "",
       "options": [
-        "Rahul Navin",
+        "“Medicinal and Aromatic Plants: Conserving Health, Heritage and Livelihoods”",
+        "“Women in Science: Catalyzing Viksit Bharat”",
+        "“Give to Gain”",
+        "“Safe Products, Confident Consumers”"
+      ],
+      "correctAnswerIndex": 0,
+      "solution": "The theme for **World Wildlife Day 2026** is \"**Medicinal and Aromatic Plants: Conserving Health, Heritage and Livelihoods**\"."
+    },
+    {
+      "section": "Important Days and Themes",
+      "text": "On what date is Odisha Day (Utkal Divas) celebrated annually?",
+      "passage": "",
+      "options": [
+        "March 24",
+        "April 1",
+        "March 23",
+        "January 1"
+      ],
+      "correctAnswerIndex": 1,
+      "solution": "**Odisha Day (Utkal Divas)** is celebrated annually on **April 1**."
+    },
+    {
+      "section": "National Appointments",
+      "text": "Who was appointed India’s Next Executive Director at the World Bank?",
+      "passage": "",
+      "options": [
         "TV Somanathan",
-        "Lt Gen Dhiraj Seth",
-        "Pralhad Joshi"
-      ],
-      "correctAnswerIndex": 3,
-      "solution": "**Pralhad Joshi** took charge as the **Education Minister** following **Dharmendra Pradhan's** resignation."
-    },
-    {
-      "section": "National Appointments",
-      "text": "Who was appointed as the next Chief of the Naval Staff (CNS) on May 9, 2026?",
-      "passage": "",
-      "options": [
-        "Vice Admiral Krishna Swaminathan",
-        "Admiral Dinesh Kumar Tripathi",
-        "Vice Admiral AN Pramod",
-        "Lt Gen Dhiraj Seth"
-      ],
-      "correctAnswerIndex": 0,
-      "solution": "**Vice Admiral Krishna Swaminathan** was appointed as the next **Chief of the Naval Staff (CNS)** on **May 9, 2026**."
-    },
-    {
-      "section": "National Appointments",
-      "text": "Who was appointed Deputy Chief of the Air Staff?",
-      "passage": "",
-      "options": [
-        "Air Marshal Tejpal Singh",
-        "Vice Admiral AN Pramod",
-        "Vice Admiral Krishna Swaminathan",
-        "Mahesh Dixit"
-      ],
-      "correctAnswerIndex": 0,
-      "solution": "**Air Marshal Tejpal Singh** was appointed as the **Deputy Chief of the Air Staff**."
-    },
-    {
-      "section": "National Appointments",
-      "text": "When is Lieutenant General NS Raja Subramani set to take charge as the new CDS?",
-      "passage": "",
-      "options": [
-        "May 30, 2026",
-        "June 1, 2026",
-        "May 9, 2026",
-        "May 31, 2026"
-      ],
-      "correctAnswerIndex": 3,
-      "solution": "**Lieutenant General NS Raja Subramani** is set to take charge as CDS on **May 31, 2026**, succeeding General Anil Chauhan."
-    },
-    {
-      "section": "National Appointments",
-      "text": "Who was appointed as NITI Aayog CEO for 2 years?",
-      "passage": "",
-      "options": [
-        "Vivek Aggarwal",
         "Anurag Jain",
-        "Mahesh Dixit",
-        "Neelkanth Mishra"
-      ],
-      "correctAnswerIndex": 1,
-      "solution": "**Anurag Jain**, a 1989-batch IAS officer, was appointed as **NITI Aayog CEO** for a term of **2 years**."
-    },
-    {
-      "section": "National Appointments",
-      "text": "Who has been appointed Chairperson of the National Commission for Backward Classes (NCBC)?",
-      "passage": "",
-      "options": [
-        "Harjeet Singh Grewal",
-        "Varsha Ashok Aglawe",
         "Neelkanth Mishra",
-        "Sadhvi Niranjan Jyoti"
+        "Vivek Aggarwal"
       ],
-      "correctAnswerIndex": 3,
-      "solution": "**Sadhvi Niranjan Jyoti** has been appointed Chairperson of the **National Commission for Backward Classes (NCBC)**."
+      "correctAnswerIndex": 2,
+      "solution": "**Neelkanth Mishra** was appointed as India’s next **Executive Director at the World Bank**."
     },
     {
-      "section": "National Appointments",
-      "text": "Who will Vice Admiral Krishna Swaminathan succeed as CNS?",
+      "section": "Current Affairs",
+      "text": "Who is set to become the new Chief Minister of Bihar after Nitish Kumar’s resignation?",
       "passage": "",
       "options": [
-        "Vice Admiral AN Pramod",
-        "Admiral Dinesh Kumar Tripathi",
-        "Air Marshal Tejpal Singh",
-        "General Anil Chauhan"
+        "Nitish Kumar",
+        "Samrat Choudhary",
+        "Yumnam Khemchand Singh",
+        "Shri Jishnu Dev Varma"
       ],
       "correctAnswerIndex": 1,
-      "solution": "**Vice Admiral Krishna Swaminathan** will succeed **Admiral Dinesh Kumar Tripathi**, who retires on May 31, 2026."
+      "solution": "**Samrat Choudhary** is set to become the new Chief Minister of **Bihar** after **Nitish Kumar's** resignation."
     },
     {
-      "section": "National Appointments",
-      "text": "Who became the first woman Director General of the Geological Survey of India (GSI)?",
+      "section": "Major Sporting Events and Achievements",
+      "text": "Who won the maiden Japan Open 2026 Title?",
       "passage": "",
       "options": [
-        "Varsha Ashok Aglawe",
-        "Sadhvi Niranjan Jyoti",
-        "Harjeet Singh Grewal",
-        "Neelkanth Mishra"
+        "P.V. Sindhu",
+        "Saina Nehwal",
+        "Nozomi Okuhara",
+        "Akane Yamaguchi"
       ],
       "correctAnswerIndex": 0,
-      "solution": "**Varsha Ashok Aglawe** became the first woman Director General of the **Geological Survey of India (GSI)**."
+      "solution": "**P.V. Sindhu** won her maiden **Japan Open 2026 Title**."
     },
     {
-      "section": "National Appointments",
-      "text": "The Director of the Enforcement Directorate (ED), Rahul Navin, received an extension of how many years?",
+      "section": "International Appointments",
+      "text": "Who became the Prime Minister of Mongolia in March 2026?",
       "passage": "",
       "options": [
-        "Six months",
-        "One year",
-        "Two years",
-        "Five years"
+        "Balendra Shah",
+        "Péter Magyar",
+        "Uchral Nyam-Osor",
+        "Sergii Koretskyi"
+      ],
+      "correctAnswerIndex": 2,
+      "solution": "**Uchral Nyam-Osor** became the **Prime Minister of Mongolia** in March 2026."
+    },
+    {
+      "section": "Important Awards 2026",
+      "text": "The Order of the White Double Cross (1st Class), Slovakia’s highest state honour, was conferred upon PM Narendra Modi by which President?",
+      "passage": "",
+      "options": [
+        "Andrej Kiska",
+        "Peter Pellegrini",
+        "Zuzana Čaputová",
+        "Ivan Gašparovič"
       ],
       "correctAnswerIndex": 1,
-      "solution": "**Rahul Navin**, Director of the **Enforcement Directorate (ED)**, received a **one-year extension**."
+      "solution": "**PM Narendra Modi** was conferred **Slovakia’s highest state honour, the Order of the White Double Cross (1st Class)**, by Slovak President **Peter Pellegrini** in Bratislava."
+    },
+    {
+      "section": "International Appointments",
+      "text": "Who represented India at the funeral of Supreme Leader Ayatollah Ali Khamenei?",
+      "passage": "",
+      "options": [
+        "Narendra Modi and S. Jaishankar",
+        "Amit Shah and Nirmala Sitharaman",
+        "Rajnath Singh and Piyush Goyal",
+        "Syed Ata Hasnain and Pabitra Margerita"
+      ],
+      "correctAnswerIndex": 3,
+      "solution": "**Bihar governor Syed Ata Hasnain** and **Minister of State for External Affairs Pabitra Margerita** represented India at the funeral of Supreme Leader Ayatollah Ali Khamenei."
+    },
+    {
+      "section": "Important Days and Themes",
+      "text": "World Meteorological Day marks the establishment of the World Meteorological Organization in which year?",
+      "passage": "",
+      "options": [
+        "1928",
+        "1915",
+        "1950",
+        "1936"
+      ],
+      "correctAnswerIndex": 2,
+      "solution": "World Meteorological Day marks the establishment of the **World Meteorological Organization** in **1950**."
+    },
+    {
+      "section": "Military Exercise & Defence in News",
+      "text": "The Indian Air Force participated in **Exercise Pitch Black 2026**, a multinational air combat exercise, in which country?",
+      "passage": "",
+      "options": [
+        "Japan",
+        "France",
+        "United States",
+        "Australia"
+      ],
+      "correctAnswerIndex": 3,
+      "solution": "**Exercise Pitch Black 2026**, a multinational air combat exercise involving the Indian Air Force, took place in **Australia**."
+    },
+    {
+      "section": "Important Awards 2026",
+      "text": "The Grand Cross of the Royal Norwegian Order of Merit, Norway’s highest honour for foreign Heads of Government, was conferred upon PM Modi by which monarch?",
+      "passage": "",
+      "options": [
+        "King Frederik X",
+        "King Harald V",
+        "King Carl XVI Gustaf",
+        "King Philippe"
+      ],
+      "correctAnswerIndex": 1,
+      "solution": "**PM Narendra Modi** received the **Grand Cross of the Royal Norwegian Order of Merit** from **King Harald V** in Oslo, Norway."
+    },
+    {
+      "section": "Awards and Honors",
+      "text": "Kailash Satyarthi, Nobel Peace Laureate, was selected for which prestigious award in its 5th edition?",
+      "passage": "",
+      "options": [
+        "Saraswati Samman",
+        "Lata Dinanath Mangeshkar Award",
+        "Prof. M. S. Swaminathan Award",
+        "Padma Vibhushan"
+      ],
+      "correctAnswerIndex": 1,
+      "solution": "Nobel Peace Laureate (2014) **Kailash Satyarthi** has been selected for the prestigious **Lata Dinanath Mangeshkar Award 2026 (5th Edition)**."
+    },
+    {
+      "section": "Events and Summit 2026",
+      "text": "Which country hosted the 52nd G7 Summit 2026 from 15 – 17 June 2026?",
+      "passage": "",
+      "options": [
+        "France",
+        "Germany",
+        "Italy",
+        "United Kingdom"
+      ],
+      "correctAnswerIndex": 0,
+      "solution": "The **52nd G7 Summit 2026** was hosted by **French President Emmanuel Macron** in **France** from **15 – 17 June 2026**."
+    },
+    {
+      "section": "Important Days and Themes 2026",
+      "text": "International Day for Biological Diversity is observed annually on which date?",
+      "passage": "",
+      "options": [
+        "May 20",
+        "May 21",
+        "May 22",
+        "May 23"
+      ],
+      "correctAnswerIndex": 2,
+      "solution": "International Day for Biological Diversity is observed annually on **22 May**."
+    },
+    {
+      "section": "Sports and Awards",
+      "text": "In the Ranji Trophy 2025–26 final, Jammu and Kashmir defeated which team?",
+      "passage": "",
+      "options": [
+        "Gujarat",
+        "Karnataka",
+        "Tamil Nadu",
+        "Bengal"
+      ],
+      "correctAnswerIndex": 1,
+      "solution": "In the final of the **Ranji Trophy 2025–26**, **Jammu and Kashmir** defeated the **Karnataka cricket team**."
+    },
+    {
+      "section": "National / State Schemes",
+      "text": "Under the Annapurna Bhandar Scheme announced by the West Bengal government, eligible women are expected to receive how much financial assistance per month?",
+      "passage": "",
+      "options": [
+        "₹1,500",
+        "₹2,000",
+        "₹2,500",
+        "₹3,000"
+      ],
+      "correctAnswerIndex": 3,
+      "solution": "The **Annapurna Bhandar Scheme** was announced in **West Bengal** on **May 11, 2026**, and provides eligible women with **₹3,000 per month** through Direct Benefit Transfer (DBT)."
+    },
+    {
+      "section": "Books and Authors",
+      "text": "Which book was authored by Dr. Shashi Tharoor according to the provided information?",
+      "passage": "",
+      "options": [
+        "Apnapan : Narendra Modi Sang Mere Anubhav",
+        "The Sage who Reimagined Hinduism",
+        "The Library Man of India",
+        "Tides of Time"
+      ],
+      "correctAnswerIndex": 1,
+      "solution": "The text mentions the book release of \"**The Sage who Reimagined Hinduism**\" by **Dr. Shashi Tharoor**."
+    },
+    {
+      "section": "Sports and Awards",
+      "text": "Which team won the Women’s Premier League 2026?",
+      "passage": "",
+      "options": [
+        "Mumbai Indians",
+        "Delhi Capitals",
+        "UP Warriorz",
+        "Royal Challengers Bengaluru"
+      ],
+      "correctAnswerIndex": 3,
+      "solution": "**Royal Challengers Bengaluru (RCB)** emerged as the champions of the **Women’s Premier League 2026**."
+    },
+    {
+      "section": "Important Days and Themes",
+      "text": "On what date is World Water Day designated by the United Nations General Assembly?",
+      "passage": "",
+      "options": [
+        "21st March",
+        "23rd March",
+        "22nd March",
+        "24th March"
+      ],
+      "correctAnswerIndex": 2,
+      "solution": "The United Nations General Assembly designated **22nd March** as **World Water Day**."
+    },
+    {
+      "section": "Military Exercise & Defence in News",
+      "text": "Which naval exercise, participated in by the Indian Navy, was held in Hawaii in 2026?",
+      "passage": "",
+      "options": [
+        "RIMPAC",
+        "Malabar",
+        "Milan",
+        "Varuna"
+      ],
+      "correctAnswerIndex": 0,
+      "solution": "The **Rim of the Pacific Exercise (RIMPAC)** 2026, which saw participation from the Indian Navy, was conducted in **Hawaii**."
+    },
+    {
+      "section": "Important Days and Themes",
+      "text": "On what date is Odisha Day (Utkal Divas) celebrated annually?",
+      "passage": "",
+      "options": [
+        "March 24",
+        "April 1",
+        "March 23",
+        "January 1"
+      ],
+      "correctAnswerIndex": 1,
+      "solution": "**Odisha Day (Utkal Divas)** is celebrated annually on **April 1**."
+    },
+    {
+      "section": "Important Days and Themes 2026",
+      "text": "World Environment Day 2026 is observed on which date?",
+      "passage": "",
+      "options": [
+        "June 1",
+        "June 5",
+        "June 7",
+        "June 17"
+      ],
+      "correctAnswerIndex": 1,
+      "solution": "World Environment Day is observed on **5th June**."
+    },
+    {
+      "section": "Major Sporting Events and Achievements",
+      "text": "Which team won the 19th edition of the Indian Premier League (IPL) in 2026?",
+      "passage": "",
+      "options": [
+        "Chennai Super Kings",
+        "Mumbai Indians",
+        "Royal Challengers Bengaluru",
+        "Gujarat Titans"
+      ],
+      "correctAnswerIndex": 2,
+      "solution": "**Royal Challengers Bengaluru (RCB)** won the **19th edition of the Indian Premier League (IPL) in 2026**, defeating Gujarat Titans."
+    },
+    {
+      "section": "Sports and Awards",
+      "text": "Which country won the Men's U-19 Cricket World Cup 2026 title?",
+      "passage": "",
+      "options": [
+        "India",
+        "England",
+        "Australia",
+        "South Africa"
+      ],
+      "correctAnswerIndex": 0,
+      "solution": "**India** clinched the **U19 Cricket World Cup title** for a record sixth time in **2026**, defeating England in the final."
+    },
+    {
+      "section": "Major Sporting Events and Achievements",
+      "text": "Who was the Men’s Singles Champion at the 2026 Australian Open?",
+      "passage": "",
+      "options": [
+        "Novak Djokovic",
+        "Carlos Alcaraz",
+        "Daniil Medvedev",
+        "Jannik Sinner"
+      ],
+      "correctAnswerIndex": 1,
+      "solution": "**Carlos Alcaraz** was the **Men’s Singles Champion** at the **2026 Australian Open**."
+    },
+    {
+      "section": "Books and Authors",
+      "text": "Shivraj Singh Chouhan authored which book among the following?",
+      "passage": "",
+      "options": [
+        "The Library Man of India",
+        "Apnapan : Narendra Modi Sang Mere Anubhav",
+        "Tides of Time",
+        "The Sage who Reimagined Hinduism"
+      ],
+      "correctAnswerIndex": 1,
+      "solution": "The text states that the book \"**Apnapan : Narendra Modi Sang Mere Anubhav**\" was authored by **Shivraj Singh Chouhan**."
+    },
+    {
+      "section": "Major Sporting Events and Achievements",
+      "text": "Who has been appointed as the Chef de Mission for India at the 2026 Commonwealth Games?",
+      "passage": "",
+      "options": [
+        "Anil Khanna",
+        "Rohit Rajpal",
+        "Narinder Batra",
+        "Rajeev Mehta"
+      ],
+      "correctAnswerIndex": 1,
+      "solution": "**Rohit Rajpal** has been appointed as the **Chef de Mission** for India at the **2026 Commonwealth Games**."
+    },
+    {
+      "section": "Science and Tech & Defence",
+      "text": "India’s first orbital data centre satellite, **\"Pathfinder\"**, is being jointly developed by which two Bengaluru-based startups?",
+      "passage": "",
+      "options": [
+        "Dhruva Space and Bellatrix Aerospace",
+        "Agnikul Cosmos and SpaceKidz India",
+        "Astrome and Kawa Space",
+        "Pixxel and Sarvam AI"
+      ],
+      "correctAnswerIndex": 3,
+      "solution": "The satellite **\"Pathfinder\"** is being jointly developed by Bengaluru-based startups **Pixxel and Sarvam AI**."
+    },
+    {
+      "section": "Awards and Honors",
+      "text": "Mamta Kalia won the Sahitya Akademi Award 2025 (Hindi) for which work?",
+      "passage": "",
+      "options": [
+        "\"Ganeshotsav\"",
+        "\"The Indian Skimmer\"",
+        "\"Jeete Jee Allahabad\"",
+        "\"Hara Parbati Katha\""
+      ],
+      "correctAnswerIndex": 2,
+      "solution": "**Mamta Kalia** won the **Sahitya Akademi Award 2025 (Hindi)** for \"**Jeete Jee Allahabad**\"."
+    },
+    {
+      "section": "Sports and Awards",
+      "text": "What was the mascot for the 1st Edition of Khelo India Tribal Games (KITG) in 2026?",
+      "passage": "",
+      "options": [
+        "Shera",
+        "Appu",
+        "Mor Veer",
+        "Gaju"
+      ],
+      "correctAnswerIndex": 2,
+      "solution": "The mascot for the **1st Edition of Khelo India Tribal Games (KITG) in 2026** was named **'Mor Veer'**."
+    },
+    {
+      "section": "Major Sporting Events and Achievements",
+      "text": "Which country clinched the Uber Cup 2026 title?",
+      "passage": "",
+      "options": [
+        "China",
+        "South Korea",
+        "Japan",
+        "Thailand"
+      ],
+      "correctAnswerIndex": 1,
+      "solution": "**South Korea** clinched the **Uber Cup 2026 title** after beating defending champions China 3-1."
+    },
+    {
+      "section": "Military Exercise & Defence in News",
+      "text": "The annual bilateral naval exercise **Bongosagar 2025** is conducted between the Indian Navy and the Navy of which neighboring country?",
+      "passage": "",
+      "options": [
+        "Bangladesh",
+        "Sri Lanka",
+        "Myanmar",
+        "Maldives"
+      ],
+      "correctAnswerIndex": 0,
+      "solution": "**Exercise Bongosagar 2025** is an annual bilateral naval exercise between the Indian Navy and the **Bangladesh Navy**."
+    },
+    {
+      "section": "Important Days and Themes 2026",
+      "text": "What is the theme of World Environment Day 2026?",
+      "passage": "",
+      "options": [
+        "Only One Earth",
+        "Beat Plastic Pollution",
+        "Inspired by Nature. For Climate. For Our Future.",
+        "Ecosystem Restoration"
+      ],
+      "correctAnswerIndex": 2,
+      "solution": "The theme of World Environment Day 2026 is **\"Inspired by Nature. For Climate. For Our Future.\"**"
+    },
+    {
+      "section": "Events and Summit 2026",
+      "text": "On 2 July 2026, Prime Minister Narendra Modi and visiting Japanese Prime Minister Sanae Takaichi jointly inaugurated a new Maruti Suzuki vehicle manufacturing plant in which state?",
+      "passage": "",
+      "options": [
+        "Gujarat",
+        "Haryana",
+        "Maharashtra",
+        "Tamil Nadu"
+      ],
+      "correctAnswerIndex": 1,
+      "solution": "PM Narendra Modi and Japanese PM Sanae Takaichi jointly inaugurated Maruti Suzuki’s new vehicle manufacturing plant at **IMT Kharkhoda, Haryana**, on **2 July 2026**."
+    },
+    {
+      "section": "Events and Summit 2026",
+      "text": "What was the theme for the BRICS Summit 2026?",
+      "passage": "",
+      "options": [
+        "\"Global Solidarity for Peace and Development\"",
+        "\"Building for Resilience, Innovation, Cooperation and Sustainability\"",
+        "\"Strengthening BRICS Partnerships\"",
+        "\"Economic Growth and Shared Prosperity\""
+      ],
+      "correctAnswerIndex": 1,
+      "solution": "The **2026 Theme** for the BRICS Summit was \"**Building for Resilience, Innovation, Cooperation and Sustainability**\"."
+    },
+    {
+      "section": "Important Days and Themes 2026",
+      "text": "World Earth Day is celebrated every year on which date across the globe?",
+      "passage": "",
+      "options": [
+        "April 21",
+        "April 22",
+        "April 23",
+        "April 24"
+      ],
+      "correctAnswerIndex": 1,
+      "solution": "World Earth Day is celebrated every year on **22 April** across the globe."
+    },
+    {
+      "section": "Important Awards 2026",
+      "text": "PM Modi became the first global leader to receive Israel’s highest parliamentary honour, the Speaker of the Knesset Medal. In which city did the award ceremony take place?",
+      "passage": "",
+      "options": [
+        "Eilat",
+        "Haifa",
+        "Jerusalem",
+        "Tel Aviv"
+      ],
+      "correctAnswerIndex": 2,
+      "solution": "**Narendra Modi** received the **Speaker of the Knesset Medal**, Israel’s highest parliamentary honour, in **Jerusalem**. He was the **first global leader** to receive this honour."
+    },
+    {
+      "section": "Important Days and Themes 2026",
+      "text": "What is the 2026 theme for World Day to Combat Desertification and Drought?",
+      "passage": "",
+      "options": [
+        "Food. Feed. Fibre.",
+        "Rising up from drought together",
+        "Her Land. Her Rights.",
+        "Rangelands: Recognize. Respect. Restore."
+      ],
+      "correctAnswerIndex": 3,
+      "solution": "The 2026 theme for World Day to Combat Desertification and Drought is **\"Rangelands: Recognize. Respect. Restore.\"**"
+    },
+    {
+      "section": "Important Days and Themes",
+      "text": "National Youth Day is observed annually on January 12th to mark the birth anniversary of whom?",
+      "passage": "",
+      "options": [
+        "Mahatma Gandhi",
+        "Netaji Subhas Chandra Bose",
+        "Swami Vivekananda",
+        "Sir C.V. Raman"
+      ],
+      "correctAnswerIndex": 2,
+      "solution": "**National Youth Day** is observed annually on **January 12th** to mark the birth anniversary of **Swami Vivekananda**."
+    },
+    {
+      "section": "Important Days and Themes 2026",
+      "text": "What is the theme for National Doctors’ Day 2026?",
+      "passage": "",
+      "options": [
+        "Lesser Scars, More Smiles",
+        "Building a Fairer, Healthier World",
+        "Behind the Mask: Who Heals the Healers?",
+        "Zero tolerance to violence against doctors and clinical establishment"
+      ],
+      "correctAnswerIndex": 2,
+      "solution": "The theme for National Doctors Day 2026 is **“Behind the Mask: Who Heals the Healers?”**"
+    },
+    {
+      "section": "Awards and Honors",
+      "text": "Which Indian lunar mission won the prestigious 2026 AIAA Goddard Award?",
+      "passage": "",
+      "options": [
+        "Chandrayaan-3",
+        "Chandrayaan-1",
+        "Mangalyaan",
+        "Chandrayaan-2"
+      ],
+      "correctAnswerIndex": 0,
+      "solution": "**Chandrayaan-3** won the prestigious **2026 AIAA Goddard Award** for its historic lunar mission."
+    },
+    {
+      "section": "Awards and Honors",
+      "text": "Who was crowned Femina Miss India World 2026, representing the state of Goa?",
+      "passage": "",
+      "options": [
+        "Sadhana Singh",
+        "Sadhvi Satish Sail",
+        "Mamta Kalia",
+        "Barkha Subba"
+      ],
+      "correctAnswerIndex": 1,
+      "solution": "**Sadhvi Satish Sail**, representing the state of **Goa**, was crowned **Femina Miss India World 2026**."
+    },
+    {
+      "section": "International Appointments",
+      "text": "Balendra Shah (Balen Shah) is the  Prime Minister of Nepal.",
+      "passage": "",
+      "options": [
+        "46th",
+        "47th",
+        "48th",
+        "45th"
+      ],
+      "correctAnswerIndex": 1,
+      "solution": "Balendra Shah (Balen Shah) is the **47th Prime Minister of Nepal**."
     }
   ],
   "imageMap": {},
@@ -189,35 +709,404 @@
           "selected": null,
           "status": "unattempted",
           "timeSpent": 0
+        },
+        {
+          "selected": null,
+          "status": "unattempted",
+          "timeSpent": 0
+        },
+        {
+          "selected": null,
+          "status": "unattempted",
+          "timeSpent": 0
+        },
+        {
+          "selected": null,
+          "status": "unattempted",
+          "timeSpent": 0
+        },
+        {
+          "selected": null,
+          "status": "unattempted",
+          "timeSpent": 0
+        },
+        {
+          "selected": null,
+          "status": "unattempted",
+          "timeSpent": 0
+        },
+        {
+          "selected": null,
+          "status": "unattempted",
+          "timeSpent": 0
+        },
+        {
+          "selected": null,
+          "status": "unattempted",
+          "timeSpent": 0
+        },
+        {
+          "selected": null,
+          "status": "unattempted",
+          "timeSpent": 0
+        },
+        {
+          "selected": null,
+          "status": "unattempted",
+          "timeSpent": 0
+        },
+        {
+          "selected": null,
+          "status": "unattempted",
+          "timeSpent": 0
+        },
+        {
+          "selected": null,
+          "status": "unattempted",
+          "timeSpent": 0
+        },
+        {
+          "selected": null,
+          "status": "unattempted",
+          "timeSpent": 0
+        },
+        {
+          "selected": null,
+          "status": "unattempted",
+          "timeSpent": 0
+        },
+        {
+          "selected": null,
+          "status": "unattempted",
+          "timeSpent": 0
+        },
+        {
+          "selected": null,
+          "status": "unattempted",
+          "timeSpent": 0
+        },
+        {
+          "selected": null,
+          "status": "unattempted",
+          "timeSpent": 0
+        },
+        {
+          "selected": null,
+          "status": "unattempted",
+          "timeSpent": 0
+        },
+        {
+          "selected": null,
+          "status": "unattempted",
+          "timeSpent": 0
+        },
+        {
+          "selected": null,
+          "status": "unattempted",
+          "timeSpent": 0
+        },
+        {
+          "selected": null,
+          "status": "unattempted",
+          "timeSpent": 0
+        },
+        {
+          "selected": null,
+          "status": "unattempted",
+          "timeSpent": 0
+        },
+        {
+          "selected": null,
+          "status": "unattempted",
+          "timeSpent": 0
+        },
+        {
+          "selected": null,
+          "status": "unattempted",
+          "timeSpent": 0
+        },
+        {
+          "selected": null,
+          "status": "unattempted",
+          "timeSpent": 0
+        },
+        {
+          "selected": null,
+          "status": "unattempted",
+          "timeSpent": 0
+        },
+        {
+          "selected": null,
+          "status": "unattempted",
+          "timeSpent": 0
+        },
+        {
+          "selected": null,
+          "status": "unattempted",
+          "timeSpent": 0
+        },
+        {
+          "selected": null,
+          "status": "unattempted",
+          "timeSpent": 0
+        },
+        {
+          "selected": null,
+          "status": "unattempted",
+          "timeSpent": 0
+        },
+        {
+          "selected": null,
+          "status": "unattempted",
+          "timeSpent": 0
+        },
+        {
+          "selected": null,
+          "status": "unattempted",
+          "timeSpent": 0
+        },
+        {
+          "selected": null,
+          "status": "unattempted",
+          "timeSpent": 0
+        },
+        {
+          "selected": null,
+          "status": "unattempted",
+          "timeSpent": 0
+        },
+        {
+          "selected": null,
+          "status": "unattempted",
+          "timeSpent": 0
+        },
+        {
+          "selected": null,
+          "status": "unattempted",
+          "timeSpent": 0
+        },
+        {
+          "selected": null,
+          "status": "unattempted",
+          "timeSpent": 0
+        },
+        {
+          "selected": null,
+          "status": "unattempted",
+          "timeSpent": 0
+        },
+        {
+          "selected": null,
+          "status": "unattempted",
+          "timeSpent": 0
+        },
+        {
+          "selected": null,
+          "status": "unattempted",
+          "timeSpent": 0
+        },
+        {
+          "selected": null,
+          "status": "unattempted",
+          "timeSpent": 0
         }
       ],
       "config": {
         "CORRECT": 1,
         "INCORRECT": 0.25,
-        "TIME_MINUTES": 20
+        "TIME_MINUTES": 25
       },
       "results": {
         "overallScore": 0,
-        "maxScore": 10,
+        "maxScore": 50,
         "accuracy": 0,
         "correctCount": 0,
         "incorrectCount": 0,
         "attemptedCount": 0,
-        "unattemptedCount": 10,
-        "totalCount": 10,
+        "unattemptedCount": 50,
+        "totalCount": 50,
         "subjectBreakdown": {
+          "Events and Summit 2026": {
+            "correct": 0,
+            "incorrect": 0,
+            "total": 5,
+            "maxMark": 5,
+            "score": 0
+          },
+          "Important Days and Themes 2026": {
+            "correct": 0,
+            "incorrect": 0,
+            "total": 7,
+            "maxMark": 7,
+            "score": 0
+          },
+          "Military Exercise & Defence in News": {
+            "correct": 0,
+            "incorrect": 0,
+            "total": 4,
+            "maxMark": 4,
+            "score": 0
+          },
+          "Sports and Awards": {
+            "correct": 0,
+            "incorrect": 0,
+            "total": 5,
+            "maxMark": 5,
+            "score": 0
+          },
+          "Important Days and Themes": {
+            "correct": 0,
+            "incorrect": 0,
+            "total": 7,
+            "maxMark": 7,
+            "score": 0
+          },
           "National Appointments": {
             "correct": 0,
             "incorrect": 0,
-            "total": 10,
-            "maxMark": 10,
+            "total": 2,
+            "maxMark": 2,
+            "score": 0
+          },
+          "Current Affairs": {
+            "correct": 0,
+            "incorrect": 0,
+            "total": 1,
+            "maxMark": 1,
+            "score": 0
+          },
+          "Major Sporting Events and Achievements": {
+            "correct": 0,
+            "incorrect": 0,
+            "total": 5,
+            "maxMark": 5,
+            "score": 0
+          },
+          "International Appointments": {
+            "correct": 0,
+            "incorrect": 0,
+            "total": 3,
+            "maxMark": 3,
+            "score": 0
+          },
+          "Important Awards 2026": {
+            "correct": 0,
+            "incorrect": 0,
+            "total": 3,
+            "maxMark": 3,
+            "score": 0
+          },
+          "Awards and Honors": {
+            "correct": 0,
+            "incorrect": 0,
+            "total": 4,
+            "maxMark": 4,
+            "score": 0
+          },
+          "National / State Schemes": {
+            "correct": 0,
+            "incorrect": 0,
+            "total": 1,
+            "maxMark": 1,
+            "score": 0
+          },
+          "Books and Authors": {
+            "correct": 0,
+            "incorrect": 0,
+            "total": 2,
+            "maxMark": 2,
+            "score": 0
+          },
+          "Science and Tech & Defence": {
+            "correct": 0,
+            "incorrect": 0,
+            "total": 1,
+            "maxMark": 1,
             "score": 0
           }
         }
       },
-      "timestamp": "2026-12-01T07:28:22.847Z",
-      "source": "Exclusive Random Round 1.1 - Req: 1-10",
+      "timestamp": "2026-12-01T08:18:54.392Z",
+      "source": "Exclusive Random Round 1.1 - Req: 1-50",
       "questions": [
+        {
+          "section": "Events and Summit 2026",
+          "text": "The BRICS Summit 2026 will be held at Bharat Mandapam, New Delhi, on which dates?",
+          "passage": "",
+          "options": [
+            "August 29-30, 2026",
+            "September 12-13, 2026",
+            "July 14-17, 2026",
+            "January 24-25, 2026"
+          ],
+          "correctAnswerIndex": 1,
+          "solution": "The **BRICS Summit 2026** is scheduled for **September 12-13, 2026**, at **Bharat Mandapam, New Delhi**."
+        },
+        {
+          "section": "Important Days and Themes 2026",
+          "text": "What is the theme for Statistics Day 2026?",
+          "passage": "",
+          "options": [
+            "Sustainable Development Goals",
+            "Connecting the world with data we can trust",
+            "Better Data, Better Lives",
+            "Unlocking the Potential of Administrative Data"
+          ],
+          "correctAnswerIndex": 3,
+          "solution": "The theme for Statistics Day 2026 is **\"Unlocking the Potential of Administrative Data.\"**"
+        },
+        {
+          "section": "Events and Summit 2026",
+          "text": "The 3rd India – Nordic Summit 2026 was held in which city?",
+          "passage": "",
+          "options": [
+            "Copenhagen, Denmark",
+            "Helsinki, Finland",
+            "Stockholm, Sweden",
+            "Oslo, Norway"
+          ],
+          "correctAnswerIndex": 3,
+          "solution": "The **3rd India – Nordic Summit 2026** was held in **Oslo, the capital of Norway**. It brought together India and the five Nordic countries: **Denmark, Finland, Iceland, Norway, and Sweden**."
+        },
+        {
+          "section": "Military Exercise & Defence in News",
+          "text": "Which country hosted the multinational military exercise **KHAAN QUEST 2026** at the Five Hills Training Area?",
+          "passage": "",
+          "options": [
+            "Kazakhstan",
+            "Uzbekistan",
+            "Mongolia",
+            "Kyrgyzstan"
+          ],
+          "correctAnswerIndex": 2,
+          "solution": "**Mongolia** was the host country for the multinational military exercise **KHAAN QUEST 2026**."
+        },
+        {
+          "section": "Sports and Awards",
+          "text": "Who is the author of the book \"The Second Orbit: Belief of a Man… Dreams of 1.4 Billion Hearts\"?",
+          "passage": "",
+          "options": [
+            "P. T. Usha",
+            "K. Arumugam",
+            "Ram Nath Kovind",
+            "Shubhanshu Shukla"
+          ],
+          "correctAnswerIndex": 3,
+          "solution": "The book **\"The Second Orbit: Belief of a Man… Dreams of 1.4 Billion Hearts\"** is a memoir (autobiography) authored by **Shubhanshu Shukla**."
+        },
+        {
+          "section": "Important Days and Themes",
+          "text": "For which discovery did Sir C.V. Raman win the 1930 Nobel Prize in Physics?",
+          "passage": "",
+          "options": [
+            "Photoelectric Effect",
+            "Theory of Relativity",
+            "The 'Raman Effect'",
+            "Quantum Mechanics"
+          ],
+          "correctAnswerIndex": 2,
+          "solution": "Sir C.V. Raman earned the **1930 Nobel Prize in Physics** for his discovery of the '**Raman Effect**'."
+        },
         {
           "section": "National Appointments",
           "text": "Who was appointed as the next Chief of the Army Staff?",
@@ -232,158 +1121,734 @@
           "solution": "**Lieutenant General Dhiraj Seth** was appointed as the next **Chief of the Army Staff**."
         },
         {
-          "section": "National Appointments",
-          "text": "Who took charge as Education Minister after Dharmendra Pradhan's resignation?",
+          "section": "Important Days and Themes",
+          "text": "What is the theme for World Wildlife Day 2026?",
           "passage": "",
           "options": [
-            "Rahul Navin",
+            "“Medicinal and Aromatic Plants: Conserving Health, Heritage and Livelihoods”",
+            "“Women in Science: Catalyzing Viksit Bharat”",
+            "“Give to Gain”",
+            "“Safe Products, Confident Consumers”"
+          ],
+          "correctAnswerIndex": 0,
+          "solution": "The theme for **World Wildlife Day 2026** is \"**Medicinal and Aromatic Plants: Conserving Health, Heritage and Livelihoods**\"."
+        },
+        {
+          "section": "Important Days and Themes",
+          "text": "On what date is Odisha Day (Utkal Divas) celebrated annually?",
+          "passage": "",
+          "options": [
+            "March 24",
+            "April 1",
+            "March 23",
+            "January 1"
+          ],
+          "correctAnswerIndex": 1,
+          "solution": "**Odisha Day (Utkal Divas)** is celebrated annually on **April 1**."
+        },
+        {
+          "section": "National Appointments",
+          "text": "Who was appointed India’s Next Executive Director at the World Bank?",
+          "passage": "",
+          "options": [
             "TV Somanathan",
-            "Lt Gen Dhiraj Seth",
-            "Pralhad Joshi"
-          ],
-          "correctAnswerIndex": 3,
-          "solution": "**Pralhad Joshi** took charge as the **Education Minister** following **Dharmendra Pradhan's** resignation."
-        },
-        {
-          "section": "National Appointments",
-          "text": "Who was appointed as the next Chief of the Naval Staff (CNS) on May 9, 2026?",
-          "passage": "",
-          "options": [
-            "Vice Admiral Krishna Swaminathan",
-            "Admiral Dinesh Kumar Tripathi",
-            "Vice Admiral AN Pramod",
-            "Lt Gen Dhiraj Seth"
-          ],
-          "correctAnswerIndex": 0,
-          "solution": "**Vice Admiral Krishna Swaminathan** was appointed as the next **Chief of the Naval Staff (CNS)** on **May 9, 2026**."
-        },
-        {
-          "section": "National Appointments",
-          "text": "Who was appointed Deputy Chief of the Air Staff?",
-          "passage": "",
-          "options": [
-            "Air Marshal Tejpal Singh",
-            "Vice Admiral AN Pramod",
-            "Vice Admiral Krishna Swaminathan",
-            "Mahesh Dixit"
-          ],
-          "correctAnswerIndex": 0,
-          "solution": "**Air Marshal Tejpal Singh** was appointed as the **Deputy Chief of the Air Staff**."
-        },
-        {
-          "section": "National Appointments",
-          "text": "When is Lieutenant General NS Raja Subramani set to take charge as the new CDS?",
-          "passage": "",
-          "options": [
-            "May 30, 2026",
-            "June 1, 2026",
-            "May 9, 2026",
-            "May 31, 2026"
-          ],
-          "correctAnswerIndex": 3,
-          "solution": "**Lieutenant General NS Raja Subramani** is set to take charge as CDS on **May 31, 2026**, succeeding General Anil Chauhan."
-        },
-        {
-          "section": "National Appointments",
-          "text": "Who was appointed as NITI Aayog CEO for 2 years?",
-          "passage": "",
-          "options": [
-            "Vivek Aggarwal",
             "Anurag Jain",
-            "Mahesh Dixit",
-            "Neelkanth Mishra"
-          ],
-          "correctAnswerIndex": 1,
-          "solution": "**Anurag Jain**, a 1989-batch IAS officer, was appointed as **NITI Aayog CEO** for a term of **2 years**."
-        },
-        {
-          "section": "National Appointments",
-          "text": "Who has been appointed Chairperson of the National Commission for Backward Classes (NCBC)?",
-          "passage": "",
-          "options": [
-            "Harjeet Singh Grewal",
-            "Varsha Ashok Aglawe",
             "Neelkanth Mishra",
-            "Sadhvi Niranjan Jyoti"
+            "Vivek Aggarwal"
           ],
-          "correctAnswerIndex": 3,
-          "solution": "**Sadhvi Niranjan Jyoti** has been appointed Chairperson of the **National Commission for Backward Classes (NCBC)**."
+          "correctAnswerIndex": 2,
+          "solution": "**Neelkanth Mishra** was appointed as India’s next **Executive Director at the World Bank**."
         },
         {
-          "section": "National Appointments",
-          "text": "Who will Vice Admiral Krishna Swaminathan succeed as CNS?",
+          "section": "Current Affairs",
+          "text": "Who is set to become the new Chief Minister of Bihar after Nitish Kumar’s resignation?",
           "passage": "",
           "options": [
-            "Vice Admiral AN Pramod",
-            "Admiral Dinesh Kumar Tripathi",
-            "Air Marshal Tejpal Singh",
-            "General Anil Chauhan"
+            "Nitish Kumar",
+            "Samrat Choudhary",
+            "Yumnam Khemchand Singh",
+            "Shri Jishnu Dev Varma"
           ],
           "correctAnswerIndex": 1,
-          "solution": "**Vice Admiral Krishna Swaminathan** will succeed **Admiral Dinesh Kumar Tripathi**, who retires on May 31, 2026."
+          "solution": "**Samrat Choudhary** is set to become the new Chief Minister of **Bihar** after **Nitish Kumar's** resignation."
         },
         {
-          "section": "National Appointments",
-          "text": "Who became the first woman Director General of the Geological Survey of India (GSI)?",
+          "section": "Major Sporting Events and Achievements",
+          "text": "Who won the maiden Japan Open 2026 Title?",
           "passage": "",
           "options": [
-            "Varsha Ashok Aglawe",
-            "Sadhvi Niranjan Jyoti",
-            "Harjeet Singh Grewal",
-            "Neelkanth Mishra"
+            "P.V. Sindhu",
+            "Saina Nehwal",
+            "Nozomi Okuhara",
+            "Akane Yamaguchi"
           ],
           "correctAnswerIndex": 0,
-          "solution": "**Varsha Ashok Aglawe** became the first woman Director General of the **Geological Survey of India (GSI)**."
+          "solution": "**P.V. Sindhu** won her maiden **Japan Open 2026 Title**."
         },
         {
-          "section": "National Appointments",
-          "text": "The Director of the Enforcement Directorate (ED), Rahul Navin, received an extension of how many years?",
+          "section": "International Appointments",
+          "text": "Who became the Prime Minister of Mongolia in March 2026?",
           "passage": "",
           "options": [
-            "Six months",
-            "One year",
-            "Two years",
-            "Five years"
+            "Balendra Shah",
+            "Péter Magyar",
+            "Uchral Nyam-Osor",
+            "Sergii Koretskyi"
+          ],
+          "correctAnswerIndex": 2,
+          "solution": "**Uchral Nyam-Osor** became the **Prime Minister of Mongolia** in March 2026."
+        },
+        {
+          "section": "Important Awards 2026",
+          "text": "The Order of the White Double Cross (1st Class), Slovakia’s highest state honour, was conferred upon PM Narendra Modi by which President?",
+          "passage": "",
+          "options": [
+            "Andrej Kiska",
+            "Peter Pellegrini",
+            "Zuzana Čaputová",
+            "Ivan Gašparovič"
           ],
           "correctAnswerIndex": 1,
-          "solution": "**Rahul Navin**, Director of the **Enforcement Directorate (ED)**, received a **one-year extension**."
+          "solution": "**PM Narendra Modi** was conferred **Slovakia’s highest state honour, the Order of the White Double Cross (1st Class)**, by Slovak President **Peter Pellegrini** in Bratislava."
+        },
+        {
+          "section": "International Appointments",
+          "text": "Who represented India at the funeral of Supreme Leader Ayatollah Ali Khamenei?",
+          "passage": "",
+          "options": [
+            "Narendra Modi and S. Jaishankar",
+            "Amit Shah and Nirmala Sitharaman",
+            "Rajnath Singh and Piyush Goyal",
+            "Syed Ata Hasnain and Pabitra Margerita"
+          ],
+          "correctAnswerIndex": 3,
+          "solution": "**Bihar governor Syed Ata Hasnain** and **Minister of State for External Affairs Pabitra Margerita** represented India at the funeral of Supreme Leader Ayatollah Ali Khamenei."
+        },
+        {
+          "section": "Important Days and Themes",
+          "text": "World Meteorological Day marks the establishment of the World Meteorological Organization in which year?",
+          "passage": "",
+          "options": [
+            "1928",
+            "1915",
+            "1950",
+            "1936"
+          ],
+          "correctAnswerIndex": 2,
+          "solution": "World Meteorological Day marks the establishment of the **World Meteorological Organization** in **1950**."
+        },
+        {
+          "section": "Military Exercise & Defence in News",
+          "text": "The Indian Air Force participated in **Exercise Pitch Black 2026**, a multinational air combat exercise, in which country?",
+          "passage": "",
+          "options": [
+            "Japan",
+            "France",
+            "United States",
+            "Australia"
+          ],
+          "correctAnswerIndex": 3,
+          "solution": "**Exercise Pitch Black 2026**, a multinational air combat exercise involving the Indian Air Force, took place in **Australia**."
+        },
+        {
+          "section": "Important Awards 2026",
+          "text": "The Grand Cross of the Royal Norwegian Order of Merit, Norway’s highest honour for foreign Heads of Government, was conferred upon PM Modi by which monarch?",
+          "passage": "",
+          "options": [
+            "King Frederik X",
+            "King Harald V",
+            "King Carl XVI Gustaf",
+            "King Philippe"
+          ],
+          "correctAnswerIndex": 1,
+          "solution": "**PM Narendra Modi** received the **Grand Cross of the Royal Norwegian Order of Merit** from **King Harald V** in Oslo, Norway."
+        },
+        {
+          "section": "Awards and Honors",
+          "text": "Kailash Satyarthi, Nobel Peace Laureate, was selected for which prestigious award in its 5th edition?",
+          "passage": "",
+          "options": [
+            "Saraswati Samman",
+            "Lata Dinanath Mangeshkar Award",
+            "Prof. M. S. Swaminathan Award",
+            "Padma Vibhushan"
+          ],
+          "correctAnswerIndex": 1,
+          "solution": "Nobel Peace Laureate (2014) **Kailash Satyarthi** has been selected for the prestigious **Lata Dinanath Mangeshkar Award 2026 (5th Edition)**."
+        },
+        {
+          "section": "Events and Summit 2026",
+          "text": "Which country hosted the 52nd G7 Summit 2026 from 15 – 17 June 2026?",
+          "passage": "",
+          "options": [
+            "France",
+            "Germany",
+            "Italy",
+            "United Kingdom"
+          ],
+          "correctAnswerIndex": 0,
+          "solution": "The **52nd G7 Summit 2026** was hosted by **French President Emmanuel Macron** in **France** from **15 – 17 June 2026**."
+        },
+        {
+          "section": "Important Days and Themes 2026",
+          "text": "International Day for Biological Diversity is observed annually on which date?",
+          "passage": "",
+          "options": [
+            "May 20",
+            "May 21",
+            "May 22",
+            "May 23"
+          ],
+          "correctAnswerIndex": 2,
+          "solution": "International Day for Biological Diversity is observed annually on **22 May**."
+        },
+        {
+          "section": "Sports and Awards",
+          "text": "In the Ranji Trophy 2025–26 final, Jammu and Kashmir defeated which team?",
+          "passage": "",
+          "options": [
+            "Gujarat",
+            "Karnataka",
+            "Tamil Nadu",
+            "Bengal"
+          ],
+          "correctAnswerIndex": 1,
+          "solution": "In the final of the **Ranji Trophy 2025–26**, **Jammu and Kashmir** defeated the **Karnataka cricket team**."
+        },
+        {
+          "section": "National / State Schemes",
+          "text": "Under the Annapurna Bhandar Scheme announced by the West Bengal government, eligible women are expected to receive how much financial assistance per month?",
+          "passage": "",
+          "options": [
+            "₹1,500",
+            "₹2,000",
+            "₹2,500",
+            "₹3,000"
+          ],
+          "correctAnswerIndex": 3,
+          "solution": "The **Annapurna Bhandar Scheme** was announced in **West Bengal** on **May 11, 2026**, and provides eligible women with **₹3,000 per month** through Direct Benefit Transfer (DBT)."
+        },
+        {
+          "section": "Books and Authors",
+          "text": "Which book was authored by Dr. Shashi Tharoor according to the provided information?",
+          "passage": "",
+          "options": [
+            "Apnapan : Narendra Modi Sang Mere Anubhav",
+            "The Sage who Reimagined Hinduism",
+            "The Library Man of India",
+            "Tides of Time"
+          ],
+          "correctAnswerIndex": 1,
+          "solution": "The text mentions the book release of \"**The Sage who Reimagined Hinduism**\" by **Dr. Shashi Tharoor**."
+        },
+        {
+          "section": "Sports and Awards",
+          "text": "Which team won the Women’s Premier League 2026?",
+          "passage": "",
+          "options": [
+            "Mumbai Indians",
+            "Delhi Capitals",
+            "UP Warriorz",
+            "Royal Challengers Bengaluru"
+          ],
+          "correctAnswerIndex": 3,
+          "solution": "**Royal Challengers Bengaluru (RCB)** emerged as the champions of the **Women’s Premier League 2026**."
+        },
+        {
+          "section": "Important Days and Themes",
+          "text": "On what date is World Water Day designated by the United Nations General Assembly?",
+          "passage": "",
+          "options": [
+            "21st March",
+            "23rd March",
+            "22nd March",
+            "24th March"
+          ],
+          "correctAnswerIndex": 2,
+          "solution": "The United Nations General Assembly designated **22nd March** as **World Water Day**."
+        },
+        {
+          "section": "Military Exercise & Defence in News",
+          "text": "Which naval exercise, participated in by the Indian Navy, was held in Hawaii in 2026?",
+          "passage": "",
+          "options": [
+            "RIMPAC",
+            "Malabar",
+            "Milan",
+            "Varuna"
+          ],
+          "correctAnswerIndex": 0,
+          "solution": "The **Rim of the Pacific Exercise (RIMPAC)** 2026, which saw participation from the Indian Navy, was conducted in **Hawaii**."
+        },
+        {
+          "section": "Important Days and Themes",
+          "text": "On what date is Odisha Day (Utkal Divas) celebrated annually?",
+          "passage": "",
+          "options": [
+            "March 24",
+            "April 1",
+            "March 23",
+            "January 1"
+          ],
+          "correctAnswerIndex": 1,
+          "solution": "**Odisha Day (Utkal Divas)** is celebrated annually on **April 1**."
+        },
+        {
+          "section": "Important Days and Themes 2026",
+          "text": "World Environment Day 2026 is observed on which date?",
+          "passage": "",
+          "options": [
+            "June 1",
+            "June 5",
+            "June 7",
+            "June 17"
+          ],
+          "correctAnswerIndex": 1,
+          "solution": "World Environment Day is observed on **5th June**."
+        },
+        {
+          "section": "Major Sporting Events and Achievements",
+          "text": "Which team won the 19th edition of the Indian Premier League (IPL) in 2026?",
+          "passage": "",
+          "options": [
+            "Chennai Super Kings",
+            "Mumbai Indians",
+            "Royal Challengers Bengaluru",
+            "Gujarat Titans"
+          ],
+          "correctAnswerIndex": 2,
+          "solution": "**Royal Challengers Bengaluru (RCB)** won the **19th edition of the Indian Premier League (IPL) in 2026**, defeating Gujarat Titans."
+        },
+        {
+          "section": "Sports and Awards",
+          "text": "Which country won the Men's U-19 Cricket World Cup 2026 title?",
+          "passage": "",
+          "options": [
+            "India",
+            "England",
+            "Australia",
+            "South Africa"
+          ],
+          "correctAnswerIndex": 0,
+          "solution": "**India** clinched the **U19 Cricket World Cup title** for a record sixth time in **2026**, defeating England in the final."
+        },
+        {
+          "section": "Major Sporting Events and Achievements",
+          "text": "Who was the Men’s Singles Champion at the 2026 Australian Open?",
+          "passage": "",
+          "options": [
+            "Novak Djokovic",
+            "Carlos Alcaraz",
+            "Daniil Medvedev",
+            "Jannik Sinner"
+          ],
+          "correctAnswerIndex": 1,
+          "solution": "**Carlos Alcaraz** was the **Men’s Singles Champion** at the **2026 Australian Open**."
+        },
+        {
+          "section": "Books and Authors",
+          "text": "Shivraj Singh Chouhan authored which book among the following?",
+          "passage": "",
+          "options": [
+            "The Library Man of India",
+            "Apnapan : Narendra Modi Sang Mere Anubhav",
+            "Tides of Time",
+            "The Sage who Reimagined Hinduism"
+          ],
+          "correctAnswerIndex": 1,
+          "solution": "The text states that the book \"**Apnapan : Narendra Modi Sang Mere Anubhav**\" was authored by **Shivraj Singh Chouhan**."
+        },
+        {
+          "section": "Major Sporting Events and Achievements",
+          "text": "Who has been appointed as the Chef de Mission for India at the 2026 Commonwealth Games?",
+          "passage": "",
+          "options": [
+            "Anil Khanna",
+            "Rohit Rajpal",
+            "Narinder Batra",
+            "Rajeev Mehta"
+          ],
+          "correctAnswerIndex": 1,
+          "solution": "**Rohit Rajpal** has been appointed as the **Chef de Mission** for India at the **2026 Commonwealth Games**."
+        },
+        {
+          "section": "Science and Tech & Defence",
+          "text": "India’s first orbital data centre satellite, **\"Pathfinder\"**, is being jointly developed by which two Bengaluru-based startups?",
+          "passage": "",
+          "options": [
+            "Dhruva Space and Bellatrix Aerospace",
+            "Agnikul Cosmos and SpaceKidz India",
+            "Astrome and Kawa Space",
+            "Pixxel and Sarvam AI"
+          ],
+          "correctAnswerIndex": 3,
+          "solution": "The satellite **\"Pathfinder\"** is being jointly developed by Bengaluru-based startups **Pixxel and Sarvam AI**."
+        },
+        {
+          "section": "Awards and Honors",
+          "text": "Mamta Kalia won the Sahitya Akademi Award 2025 (Hindi) for which work?",
+          "passage": "",
+          "options": [
+            "\"Ganeshotsav\"",
+            "\"The Indian Skimmer\"",
+            "\"Jeete Jee Allahabad\"",
+            "\"Hara Parbati Katha\""
+          ],
+          "correctAnswerIndex": 2,
+          "solution": "**Mamta Kalia** won the **Sahitya Akademi Award 2025 (Hindi)** for \"**Jeete Jee Allahabad**\"."
+        },
+        {
+          "section": "Sports and Awards",
+          "text": "What was the mascot for the 1st Edition of Khelo India Tribal Games (KITG) in 2026?",
+          "passage": "",
+          "options": [
+            "Shera",
+            "Appu",
+            "Mor Veer",
+            "Gaju"
+          ],
+          "correctAnswerIndex": 2,
+          "solution": "The mascot for the **1st Edition of Khelo India Tribal Games (KITG) in 2026** was named **'Mor Veer'**."
+        },
+        {
+          "section": "Major Sporting Events and Achievements",
+          "text": "Which country clinched the Uber Cup 2026 title?",
+          "passage": "",
+          "options": [
+            "China",
+            "South Korea",
+            "Japan",
+            "Thailand"
+          ],
+          "correctAnswerIndex": 1,
+          "solution": "**South Korea** clinched the **Uber Cup 2026 title** after beating defending champions China 3-1."
+        },
+        {
+          "section": "Military Exercise & Defence in News",
+          "text": "The annual bilateral naval exercise **Bongosagar 2025** is conducted between the Indian Navy and the Navy of which neighboring country?",
+          "passage": "",
+          "options": [
+            "Bangladesh",
+            "Sri Lanka",
+            "Myanmar",
+            "Maldives"
+          ],
+          "correctAnswerIndex": 0,
+          "solution": "**Exercise Bongosagar 2025** is an annual bilateral naval exercise between the Indian Navy and the **Bangladesh Navy**."
+        },
+        {
+          "section": "Important Days and Themes 2026",
+          "text": "What is the theme of World Environment Day 2026?",
+          "passage": "",
+          "options": [
+            "Only One Earth",
+            "Beat Plastic Pollution",
+            "Inspired by Nature. For Climate. For Our Future.",
+            "Ecosystem Restoration"
+          ],
+          "correctAnswerIndex": 2,
+          "solution": "The theme of World Environment Day 2026 is **\"Inspired by Nature. For Climate. For Our Future.\"**"
+        },
+        {
+          "section": "Events and Summit 2026",
+          "text": "On 2 July 2026, Prime Minister Narendra Modi and visiting Japanese Prime Minister Sanae Takaichi jointly inaugurated a new Maruti Suzuki vehicle manufacturing plant in which state?",
+          "passage": "",
+          "options": [
+            "Gujarat",
+            "Haryana",
+            "Maharashtra",
+            "Tamil Nadu"
+          ],
+          "correctAnswerIndex": 1,
+          "solution": "PM Narendra Modi and Japanese PM Sanae Takaichi jointly inaugurated Maruti Suzuki’s new vehicle manufacturing plant at **IMT Kharkhoda, Haryana**, on **2 July 2026**."
+        },
+        {
+          "section": "Events and Summit 2026",
+          "text": "What was the theme for the BRICS Summit 2026?",
+          "passage": "",
+          "options": [
+            "\"Global Solidarity for Peace and Development\"",
+            "\"Building for Resilience, Innovation, Cooperation and Sustainability\"",
+            "\"Strengthening BRICS Partnerships\"",
+            "\"Economic Growth and Shared Prosperity\""
+          ],
+          "correctAnswerIndex": 1,
+          "solution": "The **2026 Theme** for the BRICS Summit was \"**Building for Resilience, Innovation, Cooperation and Sustainability**\"."
+        },
+        {
+          "section": "Important Days and Themes 2026",
+          "text": "World Earth Day is celebrated every year on which date across the globe?",
+          "passage": "",
+          "options": [
+            "April 21",
+            "April 22",
+            "April 23",
+            "April 24"
+          ],
+          "correctAnswerIndex": 1,
+          "solution": "World Earth Day is celebrated every year on **22 April** across the globe."
+        },
+        {
+          "section": "Important Awards 2026",
+          "text": "PM Modi became the first global leader to receive Israel’s highest parliamentary honour, the Speaker of the Knesset Medal. In which city did the award ceremony take place?",
+          "passage": "",
+          "options": [
+            "Eilat",
+            "Haifa",
+            "Jerusalem",
+            "Tel Aviv"
+          ],
+          "correctAnswerIndex": 2,
+          "solution": "**Narendra Modi** received the **Speaker of the Knesset Medal**, Israel’s highest parliamentary honour, in **Jerusalem**. He was the **first global leader** to receive this honour."
+        },
+        {
+          "section": "Important Days and Themes 2026",
+          "text": "What is the 2026 theme for World Day to Combat Desertification and Drought?",
+          "passage": "",
+          "options": [
+            "Food. Feed. Fibre.",
+            "Rising up from drought together",
+            "Her Land. Her Rights.",
+            "Rangelands: Recognize. Respect. Restore."
+          ],
+          "correctAnswerIndex": 3,
+          "solution": "The 2026 theme for World Day to Combat Desertification and Drought is **\"Rangelands: Recognize. Respect. Restore.\"**"
+        },
+        {
+          "section": "Important Days and Themes",
+          "text": "National Youth Day is observed annually on January 12th to mark the birth anniversary of whom?",
+          "passage": "",
+          "options": [
+            "Mahatma Gandhi",
+            "Netaji Subhas Chandra Bose",
+            "Swami Vivekananda",
+            "Sir C.V. Raman"
+          ],
+          "correctAnswerIndex": 2,
+          "solution": "**National Youth Day** is observed annually on **January 12th** to mark the birth anniversary of **Swami Vivekananda**."
+        },
+        {
+          "section": "Important Days and Themes 2026",
+          "text": "What is the theme for National Doctors’ Day 2026?",
+          "passage": "",
+          "options": [
+            "Lesser Scars, More Smiles",
+            "Building a Fairer, Healthier World",
+            "Behind the Mask: Who Heals the Healers?",
+            "Zero tolerance to violence against doctors and clinical establishment"
+          ],
+          "correctAnswerIndex": 2,
+          "solution": "The theme for National Doctors Day 2026 is **“Behind the Mask: Who Heals the Healers?”**"
+        },
+        {
+          "section": "Awards and Honors",
+          "text": "Which Indian lunar mission won the prestigious 2026 AIAA Goddard Award?",
+          "passage": "",
+          "options": [
+            "Chandrayaan-3",
+            "Chandrayaan-1",
+            "Mangalyaan",
+            "Chandrayaan-2"
+          ],
+          "correctAnswerIndex": 0,
+          "solution": "**Chandrayaan-3** won the prestigious **2026 AIAA Goddard Award** for its historic lunar mission."
+        },
+        {
+          "section": "Awards and Honors",
+          "text": "Who was crowned Femina Miss India World 2026, representing the state of Goa?",
+          "passage": "",
+          "options": [
+            "Sadhana Singh",
+            "Sadhvi Satish Sail",
+            "Mamta Kalia",
+            "Barkha Subba"
+          ],
+          "correctAnswerIndex": 1,
+          "solution": "**Sadhvi Satish Sail**, representing the state of **Goa**, was crowned **Femina Miss India World 2026**."
+        },
+        {
+          "section": "International Appointments",
+          "text": "Balendra Shah (Balen Shah) is the  Prime Minister of Nepal.",
+          "passage": "",
+          "options": [
+            "46th",
+            "47th",
+            "48th",
+            "45th"
+          ],
+          "correctAnswerIndex": 1,
+          "solution": "Balendra Shah (Balen Shah) is the **47th Prime Minister of Nepal**."
         }
       ],
       "sections": [
         {
+          "name": "Awards and Honors",
+          "key": "awards-and-honors"
+        },
+        {
+          "name": "Important Awards 2026",
+          "key": "important-awards-2026"
+        },
+        {
+          "name": "Current Affairs",
+          "key": "current-affairs"
+        },
+        {
+          "name": "Events and Summit 2026",
+          "key": "events-and-summit-2026"
+        },
+        {
+          "name": "Books and Authors",
+          "key": "books-and-authors"
+        },
+        {
+          "name": "Important Days and Themes",
+          "key": "important-days-and-themes"
+        },
+        {
+          "name": "International Appointments",
+          "key": "international-appointments"
+        },
+        {
+          "name": "Military Exercise & Defence in News",
+          "key": "military-exercise--defence-in-news"
+        },
+        {
+          "name": "Science and Tech & Defence",
+          "key": "science-and-tech--defence"
+        },
+        {
           "name": "National Appointments",
           "key": "national-appointments"
+        },
+        {
+          "name": "Major Sporting Events and Achievements",
+          "key": "major-sporting-events-and-achievements"
+        },
+        {
+          "name": "Important Days and Themes 2026",
+          "key": "important-days-and-themes-2026"
+        },
+        {
+          "name": "Sports and Awards",
+          "key": "sports-and-awards"
+        },
+        {
+          "name": "National / State Schemes",
+          "key": "national--state-schemes"
         }
       ]
     }
   ],
   "sections": [
     {
+      "name": "Awards and Honors",
+      "key": "awards-and-honors"
+    },
+    {
+      "name": "Important Awards 2026",
+      "key": "important-awards-2026"
+    },
+    {
+      "name": "Current Affairs",
+      "key": "current-affairs"
+    },
+    {
+      "name": "Events and Summit 2026",
+      "key": "events-and-summit-2026"
+    },
+    {
+      "name": "Books and Authors",
+      "key": "books-and-authors"
+    },
+    {
+      "name": "Important Days and Themes",
+      "key": "important-days-and-themes"
+    },
+    {
+      "name": "International Appointments",
+      "key": "international-appointments"
+    },
+    {
+      "name": "Military Exercise & Defence in News",
+      "key": "military-exercise--defence-in-news"
+    },
+    {
+      "name": "Science and Tech & Defence",
+      "key": "science-and-tech--defence"
+    },
+    {
       "name": "National Appointments",
       "key": "national-appointments"
+    },
+    {
+      "name": "Major Sporting Events and Achievements",
+      "key": "major-sporting-events-and-achievements"
+    },
+    {
+      "name": "Important Days and Themes 2026",
+      "key": "important-days-and-themes-2026"
+    },
+    {
+      "name": "Sports and Awards",
+      "key": "sports-and-awards"
+    },
+    {
+      "name": "National / State Schemes",
+      "key": "national--state-schemes"
     }
   ],
-  "savedTime": "2026-12-01T07:28:22.847Z",
+  "savedTime": "2026-12-01T08:18:54.392Z",
   "_exclusiveUsedIndices": [
-    7,
-    2,
-    9,
-    11,
-    5,
-    14,
-    13,
+    97,
+    345,
+    108,
+    217,
+    386,
+    134,
+    252,
+    137,
+    458,
+    263,
+    52,
+    287,
+    198,
+    34,
+    203,
+    453,
+    214,
+    36,
     10,
-    1,
-    3,
-    8,
-    17,
-    18,
+    104,
+    326,
+    375,
+    395,
+    421,
+    376,
+    144,
+    216,
+    152,
+    330,
+    305,
+    383,
+    300,
+    417,
+    285,
+    243,
     15,
-    16,
-    19,
-    0,
-    12,
-    4,
-    6
+    361,
+    308,
+    232,
+    331,
+    103,
+    160,
+    320,
+    38,
+    336,
+    424,
+    352,
+    5,
+    8,
+    201
   ]
 }
